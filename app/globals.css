@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Define Gotham Pro font faces */
+@font-face {
+  font-family: 'Gotham Pro';
+  src: url('/fonts/gothampro.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Gotham Pro';
+  src: url('/fonts/gothampro_bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Gotham Pro';
+  src: url('/fonts/gothampro_black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Gotham Pro';
+  src: url('/fonts/gothampro_light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Gotham Pro';
+  src: url('/fonts/gothampro_medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Gotham Pro';
+  src: url('/fonts/gothampro_italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Gotham Pro';
+  src: url('/fonts/gothampro_blackitalic.ttf') format('truetype');
+  font-weight: 900;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Gotham Pro';
+  src: url('/fonts/gothampro_bolditalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Gotham Pro';
+  src: url('/fonts/gothampro_lightitalic.ttf') format('truetype');
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Gotham Pro';
+  src: url('/fonts/gothampro_mediumitalic.ttf') format('truetype');
+  font-weight: 500;
+  font-style: italic;
+}
+
+/* Apply Gotham Pro globally */
+* {
+  font-family: 'Gotham Pro', sans-serif;
+}
+
+/* Create classes for different font weights and styles */
+.gotham-light {
+  font-family: 'Gotham Pro', sans-serif;
+  font-weight: 300;
+}
+
+.gotham-regular {
+  font-family: 'Gotham Pro', sans-serif;
+  font-weight: 400;
+}
+
+.gotham-medium {
+  font-family: 'Gotham Pro', sans-serif;
+  font-weight: 500;
+}
+
+.gotham-bold {
+  font-family: 'Gotham Pro', sans-serif;
+  font-weight: 700;
+}
+
+.gotham-black {
+  font-family: 'Gotham Pro', sans-serif;
+  font-weight: 900;
+}
+
+.gotham-italic {
+  font-family: 'Gotham Pro', sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
